@@ -232,5 +232,31 @@
       "pt": "amigos",
       "en": "friends"
     }
+  },
+  {
+    "id": "2026-11-27-playourgames",
+    "date": "2026-11-27",
+    "poster": "assets/posters/playourgames-day.png",
+    "posterNight": "assets/posters/playourgames-night.png",
+    "cameraOrbit": "315deg 68deg 2.2m",
+    "cameraTarget": "0m 0.26m 0m",
+    "fieldOfView": "32deg",
+    "lat": 51.6589703,
+    "lng": 5.6156761,
+    "category": "marco",
+    "sample": false,
+    "address": "Mondriaanplein 12A, 5401 HX Uden",
+    "name": {
+      "pt": "PlayOurGames",
+      "en": "PlayOurGames"
+    },
+    "seen": {
+      "pt": "na PlayOurGames",
+      "en": "PlayOurGames"
+    },
+    "where": {
+      "pt": "Uden",
+      "en": "Uden"
+    }
   }
 ]
